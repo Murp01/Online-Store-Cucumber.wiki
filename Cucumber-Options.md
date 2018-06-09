@@ -1,9 +1,15 @@
 # Summary
 
-### Dry Run
+### dry run
+
 ### features
+
 ### glue
+
 ### tags
+
 ### monochrome
+
 ### format
+
 ### strict
