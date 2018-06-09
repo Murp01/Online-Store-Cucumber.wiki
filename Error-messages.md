@@ -4,8 +4,17 @@
 
 Most likely means that Cucumber-java version is incompatible with system java version.
 
+
 ### Exception in thread “main” java.lang.NoClassDefFoundError: gherkin/formatter/Formatter
 
 Gherkin version not compatible with Cucumber libraries
+
+
+### 2 Scenarios (2 undefined)
+### 6 Steps (6 undefined)
+### 0m0.000s
+### You can implement missing steps with the snippets below:
+
+Can't locate step definitions.  Maybe the gluecode is pointing to the wrong directory?
 
 
