@@ -17,4 +17,8 @@ Gherkin version not compatible with Cucumber libraries
 
 Can't locate step definitions.  Maybe the gluecode is pointing to the wrong directory?
 
+### No definition found for `the user enters "test123321" and "welcome1"
+
+This occurs in the feature file after adding the parameters.  The test works fine but the error message still appears.  See Bugs
+
 
